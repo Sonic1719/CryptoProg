@@ -1,0 +1,4 @@
+cipher_app
+*.o
+*.enc
+*.dec
